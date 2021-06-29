@@ -2,7 +2,6 @@ Your Bidirectional-Iterators must fullfil all requirements of [Forward-Iterator]
 ```cpp
 void decrement();```
 This function should advance the state by -1.
-```
 
 ```cpp
 inline std::array<int, 10> globalArray;
@@ -22,7 +21,7 @@ struct MyBidirectionalIterator : public sl::itr::iterator_interface<MyBidirectio
 		++index;
 	}
 
-	void increment()
+	void decrement()
 	{
 		--index;
 	}
