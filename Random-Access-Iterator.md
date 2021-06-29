@@ -21,6 +21,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 {
 	int index = 0;
 	MyRandomAccessIterator () = default;
+	auto operator <=>(const MyRandomAccessIterator&) const = default;
 
 	int& get() const
 	{
@@ -51,12 +52,15 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 
 ## Minimal Example
 ```cpp
+#include <Simple-Iterator/iterator_interface.hpp>
+
 inline std::array<int, 10> globalArray;
 
 struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAccessIterator , std::random_access_iterator_tag, int>
 {
 	int index = 0;
 	MyRandomAccessIterator () = default;
+	auto operator <=>(const MyRandomAccessIterator&) const = default;
 
 	int& get() const
 	{
