@@ -3,6 +3,8 @@ Your ForwardIterators must fullfil all requirements of [Input-Iterator](Input-It
 
 ## Example
 ```cpp
+#include <Simple-Iterator/iterator_interface.hpp>
+
 inline std::array<int, 10> globalArray;
 
 struct MyForwardIterator : public sl::itr::iterator_interface<MyForwardIterator , std::forward_iterator_tag, int>
