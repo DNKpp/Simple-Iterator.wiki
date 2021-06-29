@@ -1,4 +1,4 @@
-Your InputIterators must be default-initializable and movable. Beside the mentioned, they must provide the following functions:
+Your InputIterators must match std::default_initializable and std::movable concept. Beside the mentioned, they must provide the following functions:
 
 ```cpp
 value_type get() const;
