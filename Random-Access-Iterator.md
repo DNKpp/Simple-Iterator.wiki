@@ -19,7 +19,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 	int index = 0;
 	MyRandomAccessIterator () = default;
 
-	const int& get() const
+	int& get() const
 	{
 		return globalArray[index];
 	}
@@ -55,7 +55,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 	int index = 0;
 	MyRandomAccessIterator () = default;
 
-	const int& get() const
+	int& get() const
 	{
 		return globalArray[index];
 	}
