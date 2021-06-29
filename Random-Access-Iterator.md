@@ -64,5 +64,10 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 	{
 		index += distance;
 	}
+
+	std::ptrdiff_t distance(MyRandomAccessIterator other) const
+	{
+		return static_cast<std::ptrdiff_t>(index - other.index);
+	}
 };
 ```
