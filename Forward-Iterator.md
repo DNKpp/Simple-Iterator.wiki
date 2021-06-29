@@ -8,7 +8,7 @@ struct MyForwardIterator : public sl::itr::iterator_interface<MyForwardIterator 
 	int index = 0;
 	MyForwardIterator () = default;
 
-	const int& get() const
+	int& get() const
 	{
 		return globalArray[index];
 	}
