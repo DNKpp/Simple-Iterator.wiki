@@ -6,7 +6,7 @@ This function should advance the state by the given distance (both directions ar
 Note: By declaring this function, you also receive the possibility to omit ``decrement()`` and/or ``increment()``. If this is done, the iterator will use ``advance(1)`` and ``advance(-1)`` instead.
 
 ```cpp
-difference_type distance(const MyIteratorType&);
+difference_type distance(const MyIteratorType&) const;
 ```
 This function should return the actual step difference between both objects.
 
@@ -38,7 +38,13 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 	{
 		index += distance;
 	}
-};```
+
+	std::ptrdiff_t distance(MyRandomAccessIterator other) const
+	{
+		return static_cast<std::ptrdiff_t>(index - other.index);
+	}
+};
+```
 
 ### Minimal Example
 ```cpp
@@ -58,4 +64,5 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 	{
 		index += distance;
 	}
-};```
+};
+```
