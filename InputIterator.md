@@ -1,13 +1,15 @@
 Your InputIterators must be default-initializable and movable. Beside the mentioned, they must provide the following functions:
 
 ```cpp
-value_type get() const;```
+value_type get() const;
+```
 This functions should return the pointed-to object.
 Note: The return type doesn't have to be the used value_type, it could also be a simple (const) reference. 
 
 ```cpp
 void increment();```
 This function should advance the state by 1.
+```
 
 ```cpp
 inline std::array<int, 10> globalArray;
