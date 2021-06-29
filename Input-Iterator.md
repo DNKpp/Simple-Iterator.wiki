@@ -7,7 +7,8 @@ This functions should return the pointed-to object.
 Note: The return type doesn't have to be the used value_type, it could also be a simple (const) reference. 
 
 ```cpp
-void increment();```
+void increment();
+```
 This function should advance the state by 1.
 
 ```cpp
