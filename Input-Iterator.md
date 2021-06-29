@@ -24,7 +24,6 @@ struct MyInputIterator : public sl::itr::iterator_interface<MyInputIterator, std
 {
 	int index = 0;
 	TestInputIterator() = default;
-	bool operator =(const MyInputIterator&) const = default;
 
 	int get() const
 	{
