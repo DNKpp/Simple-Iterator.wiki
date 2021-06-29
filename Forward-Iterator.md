@@ -1,5 +1,5 @@
 ## Requirements
-Your ForwardIterators must fullfil all requirements of [Input-Iterator](Input-Iterator) but must also match std::regular concept.
+Your ForwardIterators must fullfil all requirements of [Input-Iterator](Input-Iterator) but must also match ``std::regular`` (which also implies ``std::equality_comparable``) concept.
 
 ## Example
 ```cpp
