@@ -1,3 +1,4 @@
+## Requirements
 Your Random-Access-Iterators must fullfil all requirements of [Bidirectional-Iterator](Bidirectional-Iterator) but must also implement the following functions.
 ```cpp
 void advance(difference_type distance);
@@ -10,7 +11,7 @@ difference_type distance(const MyIteratorType&) const;
 ```
 This function should return the actual step difference between both objects.
 
-### Full-Example
+## Full-Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
@@ -46,7 +47,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 };
 ```
 
-### Minimal Example
+## Minimal Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
