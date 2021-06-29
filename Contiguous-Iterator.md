@@ -8,6 +8,8 @@ Note: This function is not required, if your ``get()`` function returns an actua
 
 ## Full-Example
 ```cpp
+#include <Simple-Iterator/iterator_interface.hpp>
+
 inline std::array<int, 10> globalArray;
 
 struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIterator, std::random_access_iterator_tag, int>
@@ -49,6 +51,8 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 
 ## Minimal Example
 ```cpp
+#include <Simple-Iterator/iterator_interface.hpp>
+
 inline std::array<int, 10> globalArray;
 
 struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIterator, std::random_access_iterator_tag, int>
