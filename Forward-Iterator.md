@@ -11,6 +11,7 @@ struct MyForwardIterator : public sl::itr::iterator_interface<MyForwardIterator 
 {
 	int index = 0;
 	MyForwardIterator () = default;
+	bool operator =(const MyForwardIterator&) const = default;
 
 	int& get() const
 	{
