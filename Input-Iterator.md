@@ -13,6 +13,7 @@ void increment();
 ```
 This function should advance the state by 1.
 
+## Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
