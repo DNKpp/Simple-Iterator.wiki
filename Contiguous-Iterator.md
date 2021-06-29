@@ -16,6 +16,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 {
 	int index = 0;
 	MyContiguousIterator() = default;
+	auto operator <=>(const MyContiguousIterator&) const = default;
 
 	int& get() const
 	{
@@ -59,6 +60,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 {
 	int index = 0;
 	MyContiguousIterator() = default;
+	auto operator <=>(const MyContiguousIterator&) const = default;
 
 	int& get() const
 	{
