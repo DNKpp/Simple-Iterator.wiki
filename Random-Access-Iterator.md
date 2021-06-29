@@ -1,0 +1,61 @@
+Your Random-Access-Iterators must fullfil all requirements of [Bidirectional-Iterator](Bidirectional-Iterator) but must also implement the following functions.
+```cpp
+void advance(difference_type distance);
+```
+This function should advance the state by the given distance (both directions are possible).
+Note: By declaring this function, you also receive the possibility to omit ``decrement()`` and/or ``increment()``. If this is done, the iterator will use ``advance(1)`` and ``advance(-1)`` instead.
+
+```cpp
+difference_type distance(const MyIteratorType&);
+```
+This function should return the actual step difference between both objects.
+
+### Full-Example
+```cpp
+inline std::array<int, 10> globalArray;
+
+struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAccessIterator , std::random_access_iterator_tag, int>
+{
+	int index = 0;
+	MyRandomAccessIterator () = default;
+
+	const int& get() const
+	{
+		return globalArray[index];
+	}
+
+	void increment()
+	{
+		++index;
+	}
+
+	void decrement()
+	{
+		--index;
+	}
+
+	void advance(std::ptrdiff_t distance)
+	{
+		index += distance;
+	}
+};```
+
+### Minimal Example
+```cpp
+inline std::array<int, 10> globalArray;
+
+struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAccessIterator , std::random_access_iterator_tag, int>
+{
+	int index = 0;
+	MyRandomAccessIterator () = default;
+
+	const int& get() const
+	{
+		return globalArray[index];
+	}
+
+	void advance(std::ptrdiff_t distance)
+	{
+		index += distance;
+	}
+};```
