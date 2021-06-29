@@ -1,6 +1,7 @@
 Your Bidirectional-Iterators must fullfil all requirements of [Forward-Iterator](Forward-Iterator) but must also implement the following function.
 ```cpp
-void decrement();```
+void decrement();
+```
 This function should advance the state by -1.
 
 ```cpp
