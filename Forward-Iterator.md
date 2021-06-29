@@ -1,4 +1,4 @@
-Your ForwardIterators must fullfil all requirements of [InputIterator] but must also match std::regular concept.
+Your ForwardIterators must fullfil all requirements of [Input-Iterator](Input-Iterator) but must also match std::regular concept.
 
 ```cpp
 inline std::array<int, 10> globalArray;
