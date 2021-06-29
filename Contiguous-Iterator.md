@@ -1,3 +1,4 @@
+## Requirements
 Your Contiguous-Iterators must fullfil all requirements of [Random-Access-Iterator](Random-Access-Iterator) but must also implement the following function.
 ```cpp
 pointer get_ptr() const;
@@ -5,7 +6,7 @@ pointer get_ptr() const;
 This functions should return a pointer to the current pointed object.
 Note: This function is not required, if your ``get()`` function returns an actual reference. Then the address can be taken of that reference.
 
-### Full-Example
+## Full-Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
@@ -46,7 +47,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 };
 ```
 
-### Minimal Example
+## Minimal Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
