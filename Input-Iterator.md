@@ -16,6 +16,8 @@ This function should advance the state by 1.
 
 ## Example
 ```cpp
+#include <Simple-Iterator/iterator_interface.hpp>
+
 inline std::array<int, 10> globalArray;
 
 struct MyInputIterator : public sl::itr::iterator_interface<MyInputIterator, std::input_iterator_tag, int>
