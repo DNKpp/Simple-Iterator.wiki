@@ -1,4 +1,5 @@
-Your InputIterators must match std::default_initializable and std::movable concept. \n
+Your InputIterators must match std::default_initializable and std::movable concept. 
+
 Note: The Input Iterator doesn't have to be copyable. If it isn't than the post-increment operator will switch to a overload, with ``void`` as the return type.
 
 Beside the mentioned, they must provide the following functions:
