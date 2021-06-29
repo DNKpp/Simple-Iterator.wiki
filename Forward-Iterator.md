@@ -1,5 +1,6 @@
 Your ForwardIterators must fullfil all requirements of [Input-Iterator](Input-Iterator) but must also match std::regular concept.
 
+## Example
 ```cpp
 inline std::array<int, 10> globalArray;
 
