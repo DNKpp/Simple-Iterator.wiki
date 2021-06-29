@@ -15,6 +15,7 @@ struct MyBidirectionalIterator : public sl::itr::iterator_interface<MyBidirectio
 {
 	int index = 0;
 	MyBidirectionalIterator() = default;
+	bool operator =(const MyBidirectionalIterator&) const = default;
 
 	int& get() const
 	{
