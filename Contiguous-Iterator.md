@@ -14,7 +14,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 	int index = 0;
 	MyContiguousIterator() = default;
 
-	const int& get() const
+	int& get() const
 	{
 		return globalArray[index];
 	}
@@ -55,7 +55,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 	int index = 0;
 	MyContiguousIterator() = default;
 
-	const int& get() const
+	int& get() const
 	{
 		return globalArray[index];
 	}
