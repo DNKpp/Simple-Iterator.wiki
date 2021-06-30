@@ -4,7 +4,7 @@ Your Contiguous-Iterators must fullfil all requirements of [Random-Access-Iterat
 pointer get_ptr() const;
 ```
 This functions should return a pointer to the current pointed object.  
-Note: This function is not required, if your ``get()`` function returns an actual reference. Then the address can be taken of that reference.
+==Note: This function is not required, if your ``get()`` function returns an actual reference. Then the address can be taken of that reference.==
 
 ## Full-Example
 ```cpp
