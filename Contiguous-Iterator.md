@@ -35,7 +35,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 
 	void advance(std::ptrdiff_t distance)
 	{
-		index += distance;
+		index += static_cast<int>(distance);
 	}
 
 	std::ptrdiff_t distance(MyContiguousIterator other) const
@@ -69,7 +69,7 @@ struct MyContiguousIterator : public sl::itr::iterator_interface<MyContiguousIte
 
 	void advance(std::ptrdiff_t distance)
 	{
-		index += distance;
+		index += static_cast<int>(distance);
 	}
 
 	std::ptrdiff_t distance(MyContiguousIterator other) const
