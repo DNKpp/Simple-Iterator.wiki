@@ -3,8 +3,8 @@ Your Random-Access-Iterators must fullfil all requirements of [Bidirectional-Ite
 ```cpp
 void advance(difference_type distance);
 ```
-This function should advance the state by the given distance (both directions are possible).
-Note: By declaring this function, you also receive the possibility to omit ``decrement()`` and/or ``increment()``. If this is done, the iterator will use ``advance(1)`` and ``advance(-1)`` instead.
+This function should advance the state by the given distance (both directions are possible).  
+**Note:** By declaring this function, you also receive the possibility to omit ``decrement()`` and/or ``increment()``. If this is done, the iterator will use ``advance(1)`` and ``advance(-1)`` instead.
 
 ```cpp
 difference_type distance(const MyIteratorType&) const;
