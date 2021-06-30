@@ -40,7 +40,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 
 	void advance(std::ptrdiff_t distance)
 	{
-		index += distance;
+		index += static_cast<int>(distance);
 	}
 
 	std::ptrdiff_t distance(MyRandomAccessIterator other) const
@@ -69,7 +69,7 @@ struct MyRandomAccessIterator : public sl::itr::iterator_interface<MyRandomAcces
 
 	void advance(std::ptrdiff_t distance)
 	{
-		index += distance;
+		index += static_cast<int>(distance);
 	}
 
 	std::ptrdiff_t distance(MyRandomAccessIterator other) const
